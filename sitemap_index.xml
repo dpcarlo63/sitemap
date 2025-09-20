@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap>
+    <loc>https://tuonome.github.io/sitemap/sitemap-pages.xml</loc>
+    <lastmod>2025-09-20</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://tuonome.github.io/sitemap/sitemap-posts.xml</loc>
+    <lastmod>2025-09-20</lastmod>
+  </sitemap>
+  <sitemap>
+    <loc>https://tuonome.github.io/sitemap/sitemap-categories.xml</loc>
+    <lastmod>2025-09-20</lastmod>
+  </sitemap>
+</sitemapindex>
